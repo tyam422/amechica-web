@@ -2,8 +2,10 @@
 import BaseLayout from "./BaseLayout.astro";
 import BlogmuraBanner from "../components/BlogmuraBanner.astro";
 import YouTubeEmbed from "../components/YouTubeEmbed.astro";
+import SeriesBox from "../components/SeriesBox.astro";
 import { formatDate } from "../lib/groups";
 import { BLOG_RSS_PATH, BLOG_TITLE, blogPath, type BlogEntry } from "../lib/blog";
+import { episodeLabel, KOSODATE_NAME, KOSODATE_PATH } from "../lib/kosodate";
 
 interface Props {
   post: BlogEntry;
@@ -16,6 +18,25 @@ const url = new URL(blogPath(post.id), Astro.site).href;
 const siteUrl = new URL("/", Astro.site).href;
 const showUpdated = d.updated && d.updated.getTime() !== d.pubDate.getTime();
 const toDay = (date: Date) => date.toISOString().slice(0, 10);
+// 子育てシリーズの記事: パンくずは ホーム › 子育て › 第N回、シリーズ枠を出す。
+const seriesEpisode = d.series === "kosodate" ? d.seriesEpisode : undefined;
+const imageUrl = new URL(d.thumbnail ?? "/og-default.jpg", Astro.site).href;
+const breadcrumbJsonLd = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement:
+    seriesEpisode !== undefined
+      ? [
+          { "@type": "ListItem", position: 1, name: "ホーム", item: siteUrl },
+          { "@type": "ListItem", position: 2, name: KOSODATE_NAME, item: new URL(KOSODATE_PATH, Astro.site).href },
+          { "@type": "ListItem", position: 3, name: episodeLabel(seriesEpisode), item: url },
+        ]
+      : [
+          { "@type": "ListItem", position: 1, name: "ホーム", item: siteUrl },
+          { "@type": "ListItem", position: 2, name: "ブログ", item: new URL("/blog/", Astro.site).href },
+          { "@type": "ListItem", position: 3, name: d.title, item: url },
+        ],
+});
 const jsonLd = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "BlogPosting",
@@ -33,19 +54,37 @@ const jsonLd = JSON.stringify({
     name: "amechica",
     logo: { "@type": "ImageObject", url: new URL("/icon-512.png", Astro.site).href },
   },
-  image: new URL("/og-default.jpg", Astro.site).href,
+  image: imageUrl,
   isPartOf: { "@type": "Blog", name: BLOG_TITLE, url: new URL("/blog/", Astro.site).href },
 });
 ---
 
-<BaseLayout title={title} description={d.description} ogType="article" current="blog">
+<BaseLayout
+  title={title}
+  description={d.description}
+  ogType="article"
+  current={seriesEpisode !== undefined ? "kosodate" : "blog"}
+  ogImage={d.thumbnail}
+>
   <script slot="head" type="application/ld+json" set:html={jsonLd} />
+  <script slot="head" type="application/ld+json" set:html={breadcrumbJsonLd} />
   <article class="article">
     <nav class="crumb" aria-label="パンくずリスト">
       <ol>
         <li><a href="/">ホーム</a></li>
-        <li><a href="/blog/">ブログ</a></li>
-        <li aria-current="page">{d.title}</li>
+        {
+          seriesEpisode !== undefined ? (
+            <>
+              <li><a href={KOSODATE_PATH}>{KOSODATE_NAME}</a></li>
+              <li aria-current="page">{episodeLabel(seriesEpisode)}</li>
+            </>
+          ) : (
+            <>
+              <li><a href="/blog/">ブログ</a></li>
+              <li aria-current="page">{d.title}</li>
+            </>
+          )
+        }
       </ol>
     </nav>
     <h1>{d.title}</h1>
@@ -55,6 +94,7 @@ const jsonLd = JSON.stringify({
         <>　更新日：<time datetime={toDay(d.updated)}>{formatDate(d.updated)}</time></>
       )}
     </p>
+    {seriesEpisode !== undefined && <SeriesBox episode={seriesEpisode} />}
     {d.youtubeId && (
       <YouTubeEmbed
         youtubeId={d.youtubeId}
@@ -67,6 +107,9 @@ const jsonLd = JSON.stringify({
       <slot />
     </div>
     <BlogmuraBanner />
-    <p class="blog-back"><a href="/blog/">← ブログの記事一覧へ</a></p>
+    <p class="blog-back">
+      {seriesEpisode !== undefined && <><a href={KOSODATE_PATH}>← 子育てのシリーズ一覧へ</a>　</>}
+      <a href="/blog/">← ブログの記事一覧へ</a>
+    </p>
   </article>
 </BaseLayout>

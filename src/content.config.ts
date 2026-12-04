@@ -63,6 +63,12 @@ const blog = defineCollection({
     // Long-form YouTube version of the post (never a Short). Upload date from the watch page's uploadDate.
     youtubeId: z.string().optional(),
     youtubeUploadDate: z.string().optional(),
+    // 子育てシリーズ（/kosodate/）: series: kosodate と seriesEpisode: 1〜7 を付けた記事が、
+    // /kosodate/ の一覧とシリーズ枠に自動で入る（src/lib/kosodate.ts）。
+    series: z.enum(["kosodate"]).optional(),
+    seriesEpisode: z.number().int().min(1).max(7).optional(),
+    // 一覧やシェア用のサムネイル（public 配下のパス、例: /images/blog/<slug>/thumbnail.jpg）。
+    thumbnail: z.string().optional(),
     draft: z.boolean().default(false),
   }),
 });

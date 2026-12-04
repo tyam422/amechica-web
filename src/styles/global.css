@@ -760,3 +760,255 @@ main {
   margin: 2rem 0 0;
   font-size: 0.92rem;
 }
+
+/* 子育て（kosodate）: シリーズ一覧と、記事内のシリーズ枠 */
+.badge {
+  display: inline-block;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 650;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.badge--soon {
+  background: var(--warn-bg);
+  color: var(--ink-soft);
+  border: 1px solid var(--line);
+}
+
+.badge--live {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.episode-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.episode-list__link {
+  display: grid;
+  grid-template-columns: 11rem 1fr;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.8rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+a.episode-list__link:hover {
+  background: var(--accent-soft);
+  color: var(--ink);
+}
+
+.episode-list__item.is-soon .episode-list__link {
+  border-left-color: var(--line);
+  box-shadow: none;
+  background: transparent;
+}
+
+.episode-list__thumb {
+  display: block;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--accent-soft);
+}
+
+.episode-list__thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.episode-list__ph {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--accent);
+  opacity: 0.55;
+}
+
+.episode-list__item.is-soon .episode-list__thumb {
+  background: var(--warn-bg);
+}
+
+.episode-list__item.is-soon .episode-list__ph {
+  color: var(--ink-soft);
+}
+
+.episode-list__body {
+  display: block;
+  min-width: 0;
+}
+
+.episode-list__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.6rem;
+  margin: 0 0 0.2rem;
+  font-size: 0.85rem;
+}
+
+.episode-list__num {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.episode-list__age {
+  color: var(--ink-soft);
+}
+
+.episode-list__title {
+  display: block;
+  font-size: 1.08rem;
+  font-weight: 650;
+}
+
+.episode-list__item.is-soon .episode-list__title {
+  color: var(--ink-soft);
+}
+
+.episode-list__desc {
+  display: block;
+  margin-top: 0.2rem;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+
+.series-box {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  margin: 0 0 1.6rem;
+  box-shadow: var(--shadow);
+}
+
+.series-box p {
+  margin: 0;
+}
+
+.series-box__kicker {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  color: var(--ink-soft);
+}
+
+.series-box__title {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.series-box__now {
+  margin-top: 0.15rem;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.series-box__list {
+  list-style: none;
+  margin: 0.7rem 0 0.6rem;
+  padding: 0;
+  font-size: 0.93rem;
+}
+
+.series-box__list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.15rem 0.6rem;
+  padding: 0.3rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.series-box__num {
+  flex: 0 0 3.2em;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.series-box__list li.is-soon .series-box__num,
+.series-box__list li.is-soon .series-box__name {
+  color: var(--ink-soft);
+}
+
+.series-box__list li.is-current .series-box__name {
+  font-weight: 700;
+}
+
+.series-box__back {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  /* 4 つのメニュー（渡米ガイド・お店・スポット・子育て・ブログ）が 360〜390px の幅でも 1 行に収まるように */
+  .nav {
+    gap: 0.7rem;
+    font-size: 0.82rem;
+  }
+
+  .nav a {
+    white-space: nowrap;
+  }
+
+  .episode-list__link {
+    grid-template-columns: 6.5rem 1fr;
+    gap: 0.7rem;
+    padding: 0.65rem;
+  }
+
+  .episode-list__thumb {
+    max-width: none;
+  }
+
+  .episode-list__ph {
+    font-size: 0.95rem;
+  }
+
+  .episode-list__title {
+    font-size: 1rem;
+  }
+}
+
+/* 記事内の出典番号と参考文献 */
+.prose sup.cite {
+  font-size: 0.7em;
+  margin-left: 0.15em;
+  white-space: nowrap;
+}
+
+.prose sup.cite a {
+  text-decoration: none;
+}
+
+.prose ol.refs {
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+}
+
+.prose ol.refs li {
+  scroll-margin-top: 1rem;
+}
+
+.prose ol.refs li:target {
+  background: var(--accent-soft);
+}

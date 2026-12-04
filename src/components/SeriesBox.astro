@@ -1,0 +1,36 @@
+---
+import { episodeLabel, getKosodateRows, KOSODATE_EPISODES, KOSODATE_PATH, KOSODATE_SERIES_TITLE } from "../lib/kosodate";
+
+interface Props {
+  episode: number;
+}
+
+const { episode } = Astro.props;
+const rows = await getKosodateRows();
+---
+
+<aside class="series-box" aria-label="シリーズ案内">
+  <p class="series-box__kicker">シリーズ</p>
+  <p class="series-box__title">
+    <a href={KOSODATE_PATH}>{KOSODATE_SERIES_TITLE}（全{KOSODATE_EPISODES.length}回）</a>
+  </p>
+  <p class="series-box__now">この記事は{episodeLabel(episode)}です。</p>
+  <ol class="series-box__list">
+    {
+      rows.map((row) => (
+        <li class:list={{ "is-current": row.n === episode, "is-soon": !row.href }}>
+          <span class="series-box__num">{episodeLabel(row.n)}</span>
+          {row.n === episode ? (
+            <span class="series-box__name" aria-current="page">{row.title}</span>
+          ) : row.href ? (
+            <a class="series-box__name" href={row.href}>{row.title}</a>
+          ) : (
+            <span class="series-box__name">{row.title}</span>
+          )}
+          {!row.href && row.n !== episode && <span class="badge badge--soon">近日公開</span>}
+        </li>
+      ))
+    }
+  </ol>
+  <p class="series-box__back"><a href={KOSODATE_PATH}>子育てのシリーズ一覧へ →</a></p>
+</aside>
