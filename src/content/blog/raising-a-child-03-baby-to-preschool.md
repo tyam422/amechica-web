@@ -1,19 +1,13 @@
 ---
 title: "アメリカの保育・プリスクール・幼稚園、入学までに何をする？費用と補助・1歳からの検査・登録と健康の書類｜アメリカで子どもを育てる 第3回"
 description: "アメリカで子どもを育てるシリーズの第3回。赤ちゃんの時期が落ち着いてから幼稚園に入るまでに、イリノイ州（シカゴ郊外）で押さえておきたい事実をまとめます。保育の選択肢と認可、保育の費用と補助（CCAP・税の制度・WIC）、仕事の休みのその後、1歳からの検査（発達・鉛・歯）、早期介入、プリスクール、幼稚園の年齢と登録（D54）、入学前の健康の書類、チャイルドシートの段階、日本語の学びの場に触れ、僕たちの体験も添えます。"
-# TODO(公開日): 公開日が決まったら pubDate を直す。いまの日付は仮（第2回の次の週）。
-pubDate: 2026-12-19
+pubDate: 2026-12-07
 series: kosodate
 seriesEpisode: 3
 thumbnail: "/images/blog/raising-a-child-03-baby-to-preschool/thumbnail.jpg"
-# TODO(動画の公開後): この動画は、まだ YouTube に上がっていない。
-#   上がったら下の2行のコメントを外して、値を入れる（長尺動画のみ。Shorts は入れない）。
-#   uploadDate は動画の watch ページの uploadDate を、そのまま写す。
-#   youtubeId を入れるまで、記事に動画の埋め込み枠は出ない（ページはこのままで正常に表示される）。
-# youtubeId: "TODO"
-# youtubeUploadDate: "TODO"
-# 本番に出さない印: Teppei が「公開して」と言うまで draft: true のまま。公開するときは false にする（そのとき /kosodate/ の第3回も「近日公開」から記事リンクに変わる）。
-draft: true
+youtubeId: "wzHCERXPb1A"
+youtubeUploadDate: "2026-12-07T13:20:31-08:00"
+draft: false
 ---
 
 こんにちは、アメシカです。

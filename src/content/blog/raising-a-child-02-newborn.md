@@ -128,7 +128,7 @@ CDC の予防接種の案内では、B型肝炎の1回目は、出生時に勧�
 
 次は、第3回です。保育、仕事の休みのその後、早期介入、プリスクールと幼稚園、チャイルドシートの段階、家庭での日本語と補習校です。
 
-<p class="note">前回：第1回「<a href="/blog/raising-a-child-01-before-birth/">妊娠がわかってから出産まで</a>」　／　次回：第3回「保育と早期の学び」（近日公開）。シリーズの一覧は、「<a href="/kosodate/">子育て</a>」のページにあります。</p>
+<p class="note">前回：第1回「<a href="/blog/raising-a-child-01-before-birth/">妊娠がわかってから出産まで</a>」　／　次回：第3回「<a href="/blog/raising-a-child-03-baby-to-preschool/">保育と早期の学び</a>」。シリーズの一覧は、「<a href="/kosodate/">子育て</a>」のページにあります。</p>
 
 ## この記事で確認できなかったこと
 
