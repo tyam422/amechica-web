@@ -47,7 +47,7 @@ export const KOSODATE_EPISODES: KosodateEpisode[] = [
   {
     n: 4,
     title: "小学校",
-    summary: "学区と入学の手続き、授業や宿題、日本の小学校とのちがい。",
+    summary: "学年と1年の流れ、通学、英語学習者の支援と二言語クラス、特別支援、成績とテスト、昼食、放課後、途中で入るときの書類。",
     age: "5〜11歳",
   },
   {

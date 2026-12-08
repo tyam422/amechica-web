@@ -165,7 +165,7 @@ D54 には、Dooley 小学校の、日本語と英語の二言語クラスがあ
 <p>この時期が一番分からない事が多い時期だと思います。高校生時代の友達が数人たまたま同じ年に一人目の子供が生まれたのでみんなで情報を集めてなんとかやっていった気がします。</p>
 </div>
 
-<p class="note">前回：第2回「<a href="/blog/raising-a-child-02-newborn/">生まれてすぐの数か月（手続きと健診）</a>」　／　次回：第4回「小学校」（近日公開）。シリーズの一覧は、「<a href="/kosodate/">子育て</a>」のページにあります。</p>
+<p class="note">前回：第2回「<a href="/blog/raising-a-child-02-newborn/">生まれてすぐの数か月（手続きと健診）</a>」　／　次回：第4回「<a href="/blog/raising-a-child-04-elementary-school/">小学校</a>」。シリーズの一覧は、「<a href="/kosodate/">子育て</a>」のページにあります。</p>
 
 ## この記事で確認できなかったこと
 
