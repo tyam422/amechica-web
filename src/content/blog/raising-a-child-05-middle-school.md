@@ -1,19 +1,13 @@
 ---
 title: "アメリカの中学校、算数の加速はどう決まる？時間割・スマホの決まり・高校への準備・日本の高校｜アメリカで子どもを育てる 第5回"
 description: "アメリカで子どもを育てるシリーズの第5回。中学校について、イリノイ州（シカゴ郊外）で押さえておきたい事実を、シャンバーグの District 54（D54）のジュニアハイを例にまとめます。6年生から7年生への準備、1日の流れと通学、教科と選択科目と二言語クラス、算数の進み方と高校への影響、成績と宿題とテスト、英語学習者の支援のつづき（ACCESS）、スマホとタブレットといじめ、健康と予防接種とスポーツの診断書、保健と性教育、放課後と昼食、8年生から高校（D211）への準備、日本語の学びと日本の高校とのつながりに触れ、僕たちの体験も添えます。"
-# TODO(公開日): 公開日が決まったら pubDate を直す。いまの日付は仮（第4回の次の週）。
-pubDate: 2026-12-15
+pubDate: 2026-12-09
 series: kosodate
 seriesEpisode: 5
 thumbnail: "/images/blog/raising-a-child-05-middle-school/thumbnail.jpg"
-# TODO(動画の公開後): この動画は、まだ YouTube に上がっていない。
-#   上がったら下の2行の "TODO" を実際の値に直す（長尺動画のみ。Shorts は入れない）。
-#   youtubeId は11文字の動画ID。uploadDate は動画の watch ページの uploadDate を、そのまま写す。
-#   youtubeId が11文字のIDでない間は、動画の枠に「準備中」と出て、VideoObject（構造化データ）は出ない。
-youtubeId: "TODO"
-youtubeUploadDate: "TODO"
-# 本番に出さない印: Teppei が「公開して」と言うまで draft: true のまま。公開するときは false にする（そのとき /kosodate/ の第5回も「近日公開」から記事リンクに変わる）。
-draft: true
+youtubeId: "GYmS7evcy4Y"
+youtubeUploadDate: "2026-12-09T13:45:48-08:00"
+draft: false
 ---
 
 こんにちは、アメシカです。
