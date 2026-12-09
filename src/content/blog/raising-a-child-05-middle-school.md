@@ -214,7 +214,7 @@ D54 の方針では、6年生から8年生は、市民教育を受けます。7�
 <p>中学校は2年だけしかなかったのであっという間に終わってしまいました。息子本人も短かったと言っています。親に頼っている小学生から自立した高校生になるまでの成長をする大切な2年でした。</p>
 </div>
 
-<p class="note">前回：第4回「<a href="/blog/raising-a-child-04-elementary-school/">小学校</a>」　／　次回：第6回「高校」（近日公開）。シリーズの一覧は、「<a href="/kosodate/">子育て</a>」のページにあります。</p>
+<p class="note">前回：第4回「<a href="/blog/raising-a-child-04-elementary-school/">小学校</a>」　／　次回：第6回「<a href="/blog/raising-a-child-06-high-school/">高校</a>」。シリーズの一覧は、「<a href="/kosodate/">子育て</a>」のページにあります。</p>
 
 ## この記事で確認できなかったこと
 
