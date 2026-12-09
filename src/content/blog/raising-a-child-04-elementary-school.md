@@ -186,7 +186,7 @@ D54 の2026年度の最後の日は、5月26日です。夏の預け先は、公
 
 次の第5回は、中学校です。D54 では、7年生と8年生のジュニアハイです。学校の仕組みや、1日の流れ、学年が上がって変わることを話す予定です。
 
-<p class="note">前回：第3回「<a href="/blog/raising-a-child-03-baby-to-preschool/">赤ちゃんから就学前まで（保育と早期教育）</a>」　／　次回：第5回「中学校」（近日公開）。シリーズの一覧は、「<a href="/kosodate/">子育て</a>」のページにあります。</p>
+<p class="note">前回：第3回「<a href="/blog/raising-a-child-03-baby-to-preschool/">赤ちゃんから就学前まで（保育と早期教育）</a>」　／　次回：第5回「<a href="/blog/raising-a-child-05-middle-school/">中学校</a>」。シリーズの一覧は、「<a href="/kosodate/">子育て</a>」のページにあります。</p>
 
 ## この記事で確認できなかったこと
 
