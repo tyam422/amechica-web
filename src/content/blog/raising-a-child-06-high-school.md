@@ -1,19 +1,13 @@
 ---
 title: "アメリカの高校、卒業までに必要なことは？単位・GPA・州のテスト・運転免許・カウンセラー｜アメリカで子どもを育てる 第6回"
 description: "アメリカで子どもを育てるシリーズの第6回。高校について、イリノイ州（シカゴ郊外）で押さえておきたい事実を、シャンバーグ高校と学区 District 211（D211）を例にまとめます。9年生の始まりと毎年の登録、1日の流れと通学、卒業に必要な単位と条件、授業のレベル（Honors、AP、デュアルクレジット）、成績と GPA、出席、英語学習者の支援（ACCESS）、外国語と日本語とバイリテラシーのシール、州のテスト（PreACT、ACT）、スマホと iPad と AI、健康とスポーツ、運転免許とアルバイト、カウンセラー、日本の学校とのつながりに触れ、僕たちの体験も添えます。"
-# TODO(公開日): 公開日が決まったら pubDate を直す。いまの日付は仮（第5回の次の週）。
-pubDate: 2026-12-16
+pubDate: 2026-12-10
 series: kosodate
 seriesEpisode: 6
 thumbnail: "/images/blog/raising-a-child-06-high-school/thumbnail.jpg"
-# TODO(動画の公開後): この動画は、まだ YouTube に上がっていない。
-#   上がったら下の2行の "TODO" を実際の値に直す（長尺動画のみ。Shorts は入れない）。
-#   youtubeId は11文字の動画ID。uploadDate は動画の watch ページの uploadDate を、そのまま写す。
-#   youtubeId が11文字のIDでない間は、動画の枠に「準備中」と出て、VideoObject（構造化データ）は出ない。
 youtubeId: "TODO"
 youtubeUploadDate: "TODO"
-# 本番に出さない印: Teppei が「公開して」と言うまで draft: true のまま。公開するときは false にする（そのとき /kosodate/ の第6回も「近日公開」から記事リンクに変わる）。
-draft: true
+draft: false
 ---
 
 こんにちは、アメシカです。
