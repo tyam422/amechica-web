@@ -5,8 +5,8 @@ pubDate: 2026-12-10
 series: kosodate
 seriesEpisode: 6
 thumbnail: "/images/blog/raising-a-child-06-high-school/thumbnail.jpg"
-youtubeId: "TODO"
-youtubeUploadDate: "TODO"
+youtubeId: "dG2nQq3VLoI"
+youtubeUploadDate: "2026-12-10T13:13:33-08:00"
 draft: false
 ---
 
