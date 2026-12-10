@@ -233,7 +233,7 @@ D211 の運転の授業は、教室の30時間が卒業の条件で、路上の�
 <p>小学校、中学校、高校と、生徒にとってだんだんと忙しく、大変になります。ですが、息子は、小学校より中学校が楽しく、中学校より高校の方が楽しいと言っています。</p>
 </div>
 
-<p class="note">前回：第5回「<a href="/blog/raising-a-child-05-middle-school/">中学校</a>」　／　次回：第7回「大学」（最終回・近日公開）。シリーズの一覧は、「<a href="/kosodate/">子育て</a>」のページにあります。</p>
+<p class="note">前回：第5回「<a href="/blog/raising-a-child-05-middle-school/">中学校</a>」　／　次回：第7回「<a href="/blog/raising-a-child-07-college/">大学</a>」（最終回）。シリーズの一覧は、「<a href="/kosodate/">子育て</a>」のページにあります。</p>
 
 ## この記事で確認できなかったこと
 

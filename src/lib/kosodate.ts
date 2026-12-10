@@ -65,7 +65,7 @@ export const KOSODATE_EPISODES: KosodateEpisode[] = [
   {
     n: 7,
     title: "大学",
-    summary: "大学選び、費用と奨学金、入学後の暮らし。",
+    summary: "大学の種類と編入、ハーパー・プロミス、費用と出願の日程、試験の扱い、FAFSA と奨学金と529プラン、州の住民の資格と在留資格、AP とシールの単位、見学と寮、予防接種、日本の大学、シリーズのまとめ。",
     age: "18歳〜",
   },
 ];
