@@ -35,6 +35,7 @@ const topicUrl = new URL(Astro.url.pathname, Astro.site).href;
     </nav>
     <h1>{topic.data.title}</h1>
     <p class="meta">更新日：{formatDate(topic.data.updated)}</p>
+    <ShareButtons url={topicUrl} title={topic.data.title} compact />
     <YouTubeEmbed
       youtubeId={topic.data.youtubeId}
       title={topic.data.title}

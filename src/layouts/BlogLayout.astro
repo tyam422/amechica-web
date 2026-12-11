@@ -96,6 +96,7 @@ const jsonLd = JSON.stringify({
         <>　更新日：<time datetime={toDay(d.updated)}>{formatDate(d.updated)}</time></>
       )}
     </p>
+    <ShareButtons url={url} title={d.title} compact />
     {seriesEpisode !== undefined && <SeriesBox episode={seriesEpisode} />}
     {d.youtubeId && (
       <YouTubeEmbed
