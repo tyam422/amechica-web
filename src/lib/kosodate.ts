@@ -15,7 +15,7 @@ export const KOSODATE_DESCRIPTION =
 
 // YouTube の再生リストができたら、ここに URL を入れる（空なら「再生リスト」の枠は出ない）。
 // 例: "https://www.youtube.com/playlist?list=PLxxxxxxxxxxxx"
-export const KOSODATE_PLAYLIST_URL = "";
+export const KOSODATE_PLAYLIST_URL = "https://www.youtube.com/playlist?list=PLEisA1dfRLcg";
 
 export interface KosodateEpisode {
   n: number;
