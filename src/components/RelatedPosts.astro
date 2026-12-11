@@ -1,0 +1,30 @@
+---
+import { getCollection } from "astro:content";
+import { blogPath, getRelatedPosts, isBlogPublished, type BlogEntry } from "../lib/blog";
+
+interface Props {
+  post: BlogEntry;
+}
+
+const { post } = Astro.props;
+const all = (await getCollection("blog")).filter((p) => isBlogPublished(p));
+const related = getRelatedPosts(post, all, 4);
+---
+
+{
+  related.length > 0 && (
+    <section class="related-posts" aria-labelledby="related-posts-heading">
+      <h2 id="related-posts-heading">あわせて読みたい</h2>
+      <ul class="topic-list">
+        {related.map((p) => (
+          <li>
+            <a href={blogPath(p.id)}>
+              <span class="topic-list__title">{p.data.title}</span>
+              <span class="topic-list__desc">{p.data.description}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}

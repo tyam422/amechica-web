@@ -1,4 +1,5 @@
 ---
+import { YOUTUBE_CHANNEL_NAME, YOUTUBE_CHANNEL_URL, YOUTUBE_SUBSCRIBE_URL } from "../lib/youtube";
 const year = new Date().getFullYear();
 const path = Astro.url.pathname;
 ---
@@ -12,6 +13,10 @@ const path = Astro.url.pathname;
       <a href="/privacy/" aria-current={path.startsWith("/privacy") ? "page" : undefined}>プライバシーポリシー</a>
       <a href="/contact/" aria-current={path.startsWith("/contact") ? "page" : undefined}>お問い合わせ</a>
     </nav>
+    <p class="footer-youtube">
+      YouTube：<a href={YOUTUBE_CHANNEL_URL} target="_blank" rel="noopener noreferrer">{YOUTUBE_CHANNEL_NAME}</a>
+      （<a href={YOUTUBE_SUBSCRIBE_URL} target="_blank" rel="noopener noreferrer">チャンネル登録</a>）
+    </p>
     <p>© {year} amechica</p>
   </div>
 </footer>

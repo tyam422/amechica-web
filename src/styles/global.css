@@ -761,6 +761,123 @@ main {
   font-size: 0.92rem;
 }
 
+/* シェアボタン（URL を開くだけのリンク） */
+.share {
+  margin: 2rem 0 0;
+  max-width: var(--content);
+}
+
+.share__label {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 650;
+  color: var(--ink-soft);
+}
+
+.share__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.share__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.95rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+
+.share__btn:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent-hover);
+}
+
+.share__dot {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  background: var(--ink-soft);
+}
+
+.share__btn--line .share__dot {
+  background: #06c755;
+}
+
+.share__btn--x .share__dot {
+  background: #111;
+}
+
+.share__btn--hatena .share__dot {
+  background: #00a4de;
+}
+
+/* あわせて読みたい / 関連ガイド・記事 */
+.related-posts {
+  margin: 2.2rem 0 0;
+  max-width: var(--content);
+}
+
+.related-posts h2 {
+  margin: 0 0 0.7rem;
+  font-size: 1.15rem;
+}
+
+/* YouTube チャンネルへの案内 */
+.cta-box {
+  max-width: var(--content);
+  padding: 1rem 1.2rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.cta-box p {
+  margin: 0 0 0.75rem;
+}
+
+.cta-box .cta-box__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 0.5rem 1.1rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  color: var(--accent);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.cta-btn:hover {
+  background: var(--accent-soft);
+  color: var(--accent-hover);
+}
+
+.cta-btn--primary {
+  background: var(--accent);
+  color: #fff;
+}
+
+.cta-btn--primary:hover {
+  background: var(--accent-hover);
+  color: #fff;
+}
+
 /* 子育て（kosodate）: シリーズ一覧と、記事内のシリーズ枠 */
 .badge {
   display: inline-block;

@@ -1,0 +1,32 @@
+---
+// シェアボタン。URL を開くだけのリンクで、外部スクリプトは読み込まない。
+interface Props {
+  url: string;
+  title: string;
+  heading?: string;
+}
+
+const { url, title, heading = "この記事をシェアする" } = Astro.props;
+const u = encodeURIComponent(url);
+const t = encodeURIComponent(title);
+const links = [
+  { id: "line", label: "LINE", href: `https://social-plugins.line.me/lineit/share?url=${u}` },
+  { id: "x", label: "X", href: `https://twitter.com/intent/tweet?url=${u}&text=${t}` },
+  { id: "hatena", label: "はてなブックマーク", href: `https://b.hatena.ne.jp/add?mode=confirm&url=${u}&title=${t}` },
+];
+---
+
+<aside class="share" aria-label="シェア">
+  <p class="share__label">{heading}</p>
+  <ul class="share__list">
+    {
+      links.map((l) => (
+        <li>
+          <a class={`share__btn share__btn--${l.id}`} href={l.href} target="_blank" rel="noopener noreferrer">
+            <span class="share__dot" aria-hidden="true"></span>{l.label}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</aside>

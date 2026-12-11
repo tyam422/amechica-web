@@ -14,6 +14,7 @@ import {
   KOSODATE_PLAYLIST_URL,
   KOSODATE_SERIES_TITLE,
 } from "../../lib/kosodate";
+import { YOUTUBE_CHANNEL_NAME, YOUTUBE_CHANNEL_URL, YOUTUBE_SUBSCRIBE_URL } from "../../lib/youtube";
 
 const rows = await getKosodateRows();
 const publishedCount = rows.filter((r) => r.href).length;
@@ -153,6 +154,21 @@ const jsonLd = JSON.stringify({
       </section>
     )
   }
+
+  <section class="group-block" aria-labelledby="youtube-heading">
+    <div class="group-block__head">
+      <h2 id="youtube-heading">YouTubeでも見られます</h2>
+    </div>
+    <div class="cta-box">
+      <p>
+        このシリーズの各回は、YouTube（{YOUTUBE_CHANNEL_NAME}）でも動画にしています。チャンネル登録しておくと、新しい回が公開されたときに見逃しません。
+      </p>
+      <p class="cta-box__actions">
+        <a class="cta-btn cta-btn--primary" href={YOUTUBE_SUBSCRIBE_URL} target="_blank" rel="noopener noreferrer">チャンネル登録する</a>
+        <a class="cta-btn" href={YOUTUBE_CHANNEL_URL} target="_blank" rel="noopener noreferrer">チャンネルを見る</a>
+      </p>
+    </div>
+  </section>
 
   {
     related.length > 0 && (

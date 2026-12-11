@@ -16,7 +16,8 @@ const { title, description, current = "other", ogType = "website", ogImage } = A
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const siteUrl = new URL("/", Astro.site).href;
 const logoUrl = new URL("/icon-512.png", Astro.site).href;
-// Default share image is the amechica logo unless a page passes its own.
+// Default share image is the square amechica logo (twitter:card "summary"); a page that passes its own
+// landscape image gets twitter:card "summary_large_image".
 const ogImageUrl = new URL(ogImage ?? "/og-default.jpg", Astro.site).href;
 const isDefaultOgImage = !ogImage;
 const siteJsonLd = JSON.stringify({
@@ -71,7 +72,7 @@ const gaId =
     {isDefaultOgImage && <meta property="og:image:width" content="960" />}
     {isDefaultOgImage && <meta property="og:image:height" content="960" />}
     <meta property="og:image:alt" content={isDefaultOgImage ? "amechica" : title} />
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content={isDefaultOgImage ? "summary" : "summary_large_image"} />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImageUrl} />
