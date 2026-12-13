@@ -1,11 +1,11 @@
 ---
 title: "アメリカのサイズ感に、びっくり！｜車も、家も、牛乳も、ぜんぶ大きい"
 description: "シカゴ郊外に引っ越してきた人が、たいていびっくりするアメリカのサイズ感を、日本と比べてまとめました。ピックアップトラックと駐車場、高速道路と距離、家と冷蔵庫、コストコの広さ、1ガロンの牛乳、マクドナルドのドリンク、マイルや華氏まで。"
-pubDate: 2026-12-19
+pubDate: 2026-12-13
 thumbnail: "/images/blog/american-size-shock/thumbnail.jpg"
-youtubeId: "TODO"
-youtubeUploadDate: "TODO"
-draft: true
+youtubeId: "1Qba5OlW36w"
+youtubeUploadDate: "2026-12-13T13:25:50-08:00"
+draft: false
 ---
 
 こんにちは、アメシカです。
