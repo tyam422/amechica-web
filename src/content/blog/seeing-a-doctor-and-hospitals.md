@@ -1,11 +1,11 @@
 ---
 title: "アメリカで医者にかかるには？｜シカゴ郊外（シャンバーグ）のかかりつけ医・急な体調不良・病院と薬局の基本"
 description: "アメリカで医者にかかるときの基本を、シカゴ郊外シャンバーグのあたりを例に、公式の情報でまとめました。保険のネットワーク、deductible、copay、coinsurance、EOB、かかりつけ医（PCP）と小児科医の探し方と新患の予約、患者ポータル、急な体調不良のときの行き先（オンライン診療、アージェントケア、救急、911）、薬と薬局、近くの病院グループ、通訳と請求書の権利まで。"
-pubDate: 2026-12-23
+pubDate: 2026-12-24
 thumbnail: "/images/blog/seeing-a-doctor-and-hospitals/thumbnail.jpg"
-youtubeId: "TODO"
-youtubeUploadDate: "TODO"
-draft: true
+youtubeId: "xb4hkUHi3ks"
+youtubeUploadDate: "2026-12-24T15:00:30-08:00"
+draft: false
 ---
 
 こんにちは、アメシカです。
